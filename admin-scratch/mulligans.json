@@ -2,7 +2,5 @@
   "schema": 1,
   "period": "2H26",
   "fine": 20,
-  "entries": [
-    {"member": "Keith Roberts", "bet": "loser", "old_symbol": "KSS", "new_symbol": "AVGO", "declared_date": "2026-12-14", "entry_date": "2026-12-14", "entry_price": 348.12, "recorded_at": "2026-12-15T23:25:33Z", "note": "Email", "override": "Practice test"}
-  ]
+  "entries": []
 }
