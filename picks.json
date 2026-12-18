@@ -116,7 +116,8 @@
     }
   ],
   "splits": [
-  { "symbol": "RUBI", "date": "2026-10-30", "num": 1, "den": 25 }
+    { "symbol": "RUBI", "date": "2026-10-30", "num": 1, "den": 25 },
+    { "symbol": "RUBI", "date": "2026-12-18", "num": 10, "den": 849 }
   ],
   "watchlist": [
     {
