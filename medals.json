@@ -14,7 +14,7 @@
   "opening": {
     "Al": {
       "periods": 21,
-      "best_period": 40,
+      "best_period": 13,
       "sp": {
         "g": 4,
         "s": 1,
@@ -43,7 +43,7 @@
     },
     "Bob": {
       "periods": 21,
-      "best_period": 30,
+      "best_period": 16,
       "sp": {
         "g": 5,
         "s": 9,
@@ -72,7 +72,7 @@
     },
     "Dave": {
       "periods": 18,
-      "best_period": 31,
+      "best_period": 13,
       "sp": {
         "g": 6,
         "s": 4,
@@ -101,7 +101,7 @@
     },
     "Joe": {
       "periods": 12,
-      "best_period": 34,
+      "best_period": 18,
       "sp": {
         "g": 1,
         "s": 2,
@@ -130,7 +130,7 @@
     },
     "Keith": {
       "periods": 12,
-      "best_period": 30,
+      "best_period": 11,
       "sp": {
         "g": 0,
         "s": 0,
@@ -159,7 +159,7 @@
     },
     "Ron": {
       "periods": 21,
-      "best_period": 38,
+      "best_period": 17,
       "sp": {
         "g": 5,
         "s": 3,
@@ -188,7 +188,7 @@
     },
     "Tim": {
       "periods": 21,
-      "best_period": 31,
+      "best_period": 16,
       "sp": {
         "g": 0,
         "s": 2,
@@ -217,7 +217,7 @@
     },
     "Mike": {
       "periods": 0,
-      "best_period": 29,
+      "best_period": 0,
       "sp": {
         "g": 0,
         "s": 0,
@@ -246,7 +246,7 @@
     },
     "Scott": {
       "periods": 0,
-      "best_period": 18,
+      "best_period": 0,
       "sp": {
         "g": 0,
         "s": 0,
