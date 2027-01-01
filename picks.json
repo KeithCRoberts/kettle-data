@@ -1,7 +1,7 @@
 {
-  "period": "2H26",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
+  "period": "1H27",
+  "period_start": "2027-01-04",
+  "period_end": "2027-06-30",
   "payoff": {
     "ante": 100,
     "win": 85,
@@ -14,341 +14,343 @@
       "slacker": 50
     }
   },
+  "splits": [],
   "members": [
     {
       "name": "Al Hammelman",
       "nickname": "Al",
-      "S&P": 7777.0,
-      "gainer": "CLYM",
-      "loser": "SDOT",
-      "lock": "LQDA",
-      "basket1": "CLYM",
-      "basket2": "LQDA",
-      "basket3": "RVMD"
+      "S&P": 7778.0,
+      "gainer": "NTSK",
+      "loser": "SLTE",
+      "lock": "TENB",
+      "basket1": "NTSK",
+      "basket2": "SAIL",
+      "basket3": "RPD"
     },
     {
       "name": "Bob Taubert",
       "nickname": "Bob",
-      "S&P": 7828.0,
-      "gainer": "LRCX",
+      "S&P": 7951.0,
+      "gainer": "PODD",
       "loser": "RGTI",
-      "lock": "CGEM",
-      "basket1": "MU",
-      "basket2": "LRCX",
-      "basket3": "NVDA"
+      "lock": "UTHR",
+      "basket1": "ADP",
+      "basket2": "CDNA",
+      "basket3": "VCEL"
     },
     {
       "name": "Dave Fink",
       "nickname": "Dave",
-      "S&P": 7955.0,
-      "gainer": "ANET",
-      "loser": "LRCX",
-      "lock": "WVE",
-      "basket1": "SERV",
-      "basket2": "ZS",
-      "basket3": "TTD"
+      "S&P": 7210.0,
+      "gainer": "LRCX",
+      "loser": "UEC",
+      "lock": "OKLO",
+      "basket1": "SNDK",
+      "basket2": "TXN",
+      "basket3": "ADI"
     },
     {
       "name": "Joe Kaberlein",
       "nickname": "Joe",
-      "S&P": 7711.0,
-      "gainer": "AXON",
-      "loser": "MSTR",
-      "lock": "CRM",
-      "basket1": "SEZL",
-      "basket2": "AMZN",
-      "basket3": "MSFT"
-    },
-    {
-      "name": "Keith Roberts",
-      "nickname": "Keith",
-      "S&P": 7805.0,
-      "gainer": "CEG",
-      "loser": "KSS",
-      "lock": "OKLO",
-      "basket1": "CEG",
-      "basket2": "MU",
-      "basket3": "VST"
+      "S&P": 7529.3,
+      "gainer": "OWL",
+      "loser": "CRCL",
+      "lock": "IREN",
+      "basket1": "AVGO",
+      "basket2": "GOOGL",
+      "basket3": "ANT"
     },
     {
       "name": "Mike Hamlin",
       "nickname": "Mike",
-      "S&P": 7750.0,
-      "gainer": "BEN",
+      "S&P": 7765.0,
+      "gainer": "ANF",
       "loser": "LEN",
-      "lock": "GTX",
-      "basket1": "ABBV",
-      "basket2": "NWPX",
-      "basket3": "CMI"
-    },
-    {
-      "name": "Ron Taubert",
-      "nickname": "Ron",
-      "S&P": 7679.0,
-      "gainer": "SOFI",
-      "loser": "PGNY",
-      "lock": "GCT",
-      "basket1": "AMZN",
-      "basket2": "META",
-      "basket3": "PLTR"
+      "lock": "ANT",
+      "basket1": "AVGO",
+      "basket2": "WM",
+      "basket3": "TMUS"
     },
     {
       "name": "Scott Valk",
       "nickname": "Scott",
-      "S&P": 7949.0,
-      "gainer": "CAT",
-      "loser": "F",
-      "lock": "IBM",
-      "basket1": "ASTS",
-      "basket2": "SNDK",
-      "basket3": "TER"
+      "S&P": 7851.0,
+      "gainer": "AMAT",
+      "loser": "BYND",
+      "lock": "QBTS",
+      "basket1": "AVGO",
+      "basket2": "ANET",
+      "basket3": "ASTS"
+    },
+    {
+      "name": "Keith Roberts",
+      "nickname": "Keith",
+      "S&P": 7450.0,
+      "gainer": "UAL",
+      "loser": "CRWV",
+      "lock": "MRVL",
+      "basket1": "AVGO",
+      "basket2": "UAL",
+      "basket3": "MU"
+    },
+    {
+      "name": "Ron Taubert",
+      "nickname": "Ron",
+      "S&P": 7587.0,
+      "gainer": "MSTR",
+      "loser": "PANW",
+      "lock": "BNTX",
+      "basket1": "GOOGL",
+      "basket2": "SMCI",
+      "basket3": "SOFI"
     },
     {
       "name": "Tim Osborne",
       "nickname": "Tim",
-      "S&P": 7829.94,
-      "gainer": "ASST",
-      "loser": "RUBI",
-      "lock": "SNDK",
-      "basket1": "UI",
-      "basket2": "MU",
-      "basket3": "WDC"
+      "S&P": 7814.25,
+      "gainer": "BE",
+      "loser": "JEM",
+      "lock": "ASST",
+      "basket1": "LITE",
+      "basket2": "CRWD",
+      "basket3": "MRVL"
     }
-  ],
-  "splits": [
-    { "symbol": "RUBI", "date": "2026-10-30", "num": 1, "den": 25 },
-    { "symbol": "RUBI", "date": "2026-12-18", "num": 10, "den": 849 }
   ],
   "watchlist": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "open": 7499.36
+      "open": 7265.61
     },
     {
-      "symbol": "ABBV",
-      "name": "AbbVie Inc.",
-      "open": 251.64
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "open": 350.52
     },
     {
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "open": 238.34
+      "symbol": "ADP",
+      "name": "Automatic Data Processing",
+      "open": 317.76
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "open": 286.24
     },
     {
       "symbol": "ANET",
       "name": "Arista Networks",
-      "open": 169.88
+      "open": 228.02
+    },
+    {
+      "symbol": "ANF",
+      "name": "Abercrombie & Fitch Co.",
+      "open": 185.14
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "open": 144.7
     },
     {
       "symbol": "ASST",
-      "name": "Strive, Inc.",
-      "open": 10.91
+      "name": "Strive, Inc",
+      "open": 11.98
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile",
-      "open": 88.86
+      "open": 24.83
     },
     {
-      "symbol": "AXON",
-      "name": "Axon Enterprise",
-      "open": 560.61
+      "symbol": "AVGO",
+      "name": "Broadcom Inc",
+      "open": 386.85
     },
     {
-      "symbol": "BEN",
-      "name": "Franklin Resources",
-      "open": 33.27
+      "symbol": "BE",
+      "name": "Bloom Energy Corporation",
+      "open": 205.54
     },
     {
-      "symbol": "CAT",
-      "name": "Caterpillar Inc.",
-      "open": 1064.9
+      "symbol": "BNTX",
+      "name": "BioNTech SE",
+      "open": 81.73
     },
     {
-      "symbol": "CEG",
-      "name": "Constellation Energy",
-      "open": 248.37
+      "symbol": "BYND",
+      "name": "Beyond Meat, Inc",
+      "open": 5.35
     },
     {
-      "symbol": "CGEM",
-      "name": "Cullinan Therapeutics",
-      "open": 18.21
+      "symbol": "CDNA",
+      "name": "CareDx, Inc.",
+      "open": 80.4
     },
     {
-      "symbol": "CLYM",
-      "name": "Climb Bio",
-      "open": 13.04
+      "symbol": "CRCL",
+      "name": "Circle Internet Group",
+      "open": 43.89
     },
     {
-      "symbol": "CMI",
-      "name": "Cummins Inc",
-      "open": 713.21
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "open": 269.57
     },
     {
-      "symbol": "CRM",
-      "name": "Salesforce",
-      "open": 156.66
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "open": 51.57
     },
     {
-      "symbol": "F",
-      "name": "Ford",
-      "open": 13.9
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc",
+      "open": 281.25
     },
     {
-      "symbol": "GCT",
-      "name": "GigaCloud Technology",
-      "open": 31.6
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "open": 12.63
     },
     {
-      "symbol": "GTX",
-      "name": "Garrett Motion Inc",
-      "open": 36.23
-    },
-    {
-      "symbol": "IBM",
-      "name": "IBM",
-      "open": 281.21
-    },
-    {
-      "symbol": "KSS",
-      "name": "Kohl's Corporation",
-      "open": 17.72
+      "symbol": "JEM",
+      "name": "Cayman Holdings Limited",
+      "open": 5.83
     },
     {
       "symbol": "LEN",
       "name": "Lennar Corporation",
-      "open": 90.48
+      "open": 60.54
     },
     {
-      "symbol": "LQDA",
-      "name": "Liquidia Corporation",
-      "open": 79.73
+      "symbol": "LITE",
+      "name": "Lumentum Holdings",
+      "open": 605.44
     },
     {
       "symbol": "LRCX",
       "name": "Lam Research",
-      "open": 433.33
+      "open": 172.29
     },
     {
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "open": 563.29
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "open": 373.02
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "open": 155.54
     },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
-      "open": 86.93
+      "open": 64.1
     },
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "open": 1154.29
+      "open": 680.03
     },
     {
-      "symbol": "NVDA",
-      "name": "Nvidia",
-      "open": 200.09
-    },
-    {
-      "symbol": "NWPX",
-      "name": "NWPX Infrastructure",
-      "open": 149.94
+      "symbol": "NTSK",
+      "name": "Netskope",
+      "open": 43.72
     },
     {
       "symbol": "OKLO",
       "name": "Oklo Inc",
-      "open": 52.33
+      "open": 19.24
     },
     {
-      "symbol": "PGNY",
-      "name": "Progyny, Inc",
-      "open": 28.83
+      "symbol": "OWL",
+      "name": "Blue Owl Capital",
+      "open": 9.14
     },
     {
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "open": 116.67
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "open": 514.17
+    },
+    {
+      "symbol": "PODD",
+      "name": "Insulet Corporation",
+      "open": 139.16
+    },
+    {
+      "symbol": "QBTS",
+      "name": "D-Wave Quantum",
+      "open": 8.45
     },
     {
       "symbol": "RGTI",
       "name": "Rigetti Computing",
-      "open": 19.32
+      "open": 9.9
     },
     {
-      "symbol": "RUBI",
-      "name": "Rubico",
-      "open": 5.43
+      "symbol": "RPD",
+      "name": "Rapid7",
+      "open": 23.23
     },
     {
-      "symbol": "RVMD",
-      "name": "Revolution Medicines",
-      "open": 187.28
+      "symbol": "SAIL",
+      "name": "SailPoint",
+      "open": 29.45
     },
     {
-      "symbol": "SDOT",
-      "name": "Sadot Group Inc",
-      "open": 35.09
+      "symbol": "SLTE",
+      "name": "Slate Medicines",
+      "open": 7.64
     },
     {
-      "symbol": "SERV",
-      "name": "Serve Robotics",
-      "open": 6.58
-    },
-    {
-      "symbol": "SEZL",
-      "name": "Sezzle Inc.",
-      "open": 171.63
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "open": 25.65
     },
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
-      "open": 2273.73
+      "open": 83.77
     },
     {
       "symbol": "SOFI",
       "name": "SoFi Technologies",
-      "open": 17.93
+      "open": 12.65
     },
     {
-      "symbol": "TER",
-      "name": "Teradyne",
-      "open": 483.84
+      "symbol": "TENB",
+      "name": "Tenable Holdings",
+      "open": 61.83
     },
     {
-      "symbol": "TTD",
-      "name": "The Trade Desk",
-      "open": 18.08
+      "symbol": "TMUS",
+      "name": "T-Mobile US",
+      "open": 168.82
     },
     {
-      "symbol": "UI",
-      "name": "Ubiquiti Inc",
-      "open": 534.03
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "open": 283.62
     },
     {
-      "symbol": "VST",
-      "name": "Vistra Corp",
-      "open": 158.63
+      "symbol": "UAL",
+      "name": "United Airlines Holdings",
+      "open": 105.31
     },
     {
-      "symbol": "WDC",
-      "name": "Western Digital",
-      "open": 638.72
+      "symbol": "UEC",
+      "name": "Uranium Energy Corp",
+      "open": 5.55
     },
     {
-      "symbol": "WVE",
-      "name": "Wave Life Sciences",
-      "open": 5.81
+      "symbol": "UTHR",
+      "name": "United Therapeutics",
+      "open": 552.56
     },
     {
-      "symbol": "ZS",
-      "name": "Zscaler",
-      "open": 141.15
+      "symbol": "VCEL",
+      "name": "Vericel Corporation",
+      "open": 62.05
+    },
+    {
+      "symbol": "WM",
+      "name": "Waste Management",
+      "open": 240.21
     }
   ]
 }
